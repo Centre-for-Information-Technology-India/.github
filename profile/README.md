@@ -4,7 +4,7 @@ Replace placeholder values (domains, emails, links, images) before publishing.
 -->
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/230123163?s=200&v=4" alt="Centre for Information Technology India Logo" width="100%">
+  <img src="https://avatars.githubusercontent.com/u/230123163?s=200&v=4" alt="Centre for Information Technology India Logo">
 </p>
 
 <h1 align="center">Centre for Information Technology India</h1>
@@ -15,7 +15,7 @@ Replace placeholder values (domains, emails, links, images) before publishing.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Centre-for-Information-Technology-India"><img src="https://img.shields.io/badge/Org-Centre--Info--Tech-blue?style=flat-square" alt="Org Badge"></a>
+  <a href="https://github.com/Centre-for-Information-Technology-India"><img src="https://img.shields.io/badge/Org-Centre--for--Information--Technology--India-blue?style=flat-square" alt="Org Badge"></a>
   <a href="https://github.com/Centre-for-Information-Technology-India"><img src="https://img.shields.io/badge/Focus-AI%20%7C%20Web3%20%7C%20Security%20%7C%20Esports%20%7C%20Dev-ff69b4?style=flat-square" alt="Focus Areas"></a>
   <img src="https://img.shields.io/badge/Founded-2022-orange?style=flat-square" alt="Founded">
   <img src="https://img.shields.io/badge/Founder-Amaan%20Ahmad-success?style=flat-square" alt="Founder">
